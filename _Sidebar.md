@@ -6,8 +6,10 @@
 ### Blocks
 - [Heating/Cooling Block](Heating/Cooling-Block)
 - [Cheese](Cheese)
+- [Coaster](Coaster)
 - [Feast](Feast)
 ### Items
+- [Tankard](Tankard)
 - [Foods](Foods)
 - [Drinks](Drinks)
 ### Other
