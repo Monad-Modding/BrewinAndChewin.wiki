@@ -30,7 +30,9 @@ Brewin' and Chewin' introduces new mechanics for when you're settled in with the
 ## Fermenting
 As soon as you get a **Keg**, you may enter the world of fermenting. Here you may create drinks, cheese, and light snacks.
 
-You can put up to 4 ingredients inside a keg, with an additional slot for fluids such as water, honey, and milk. You will also want to keep the temperature of the keg in mind, which may. If the ingredients, fluid and temperature match, the keg will start brewing. Most drinks need a [Tankard](Tankard) to be served in, and cheeses require Honeycomb to be served. The finished fluid slot will tell you which item to use. Simply add the container to the corresponding slot or right-click the pot with it to take a serving!
+You can put up to 4 ingredients inside a keg, with an additional slot for fluids such as water, honey, and milk. You will also want to keep the temperature of the keg in mind, which may. If the ingredients, fluid and temperature match, the keg will start brewing. 
+
+Most drinks need a [Tankard](Tankard) to be served in, and cheeses require Honeycomb to be served. The finished fluid slot will tell you which item to use. Simply add the container to the corresponding slot or right-click the pot with it to take a serving!
 
 <img src=https://github.com/user-attachments/assets/25ceea04-f234-446f-9ed4-ce0815e436c8 alt="Keg on the docsk" width=400>
 
