@@ -36,7 +36,7 @@ Most drinks require a [Tankard](Tankard) to be served in, and cheeses require Ho
 
 <img src=https://github.com/user-attachments/assets/25ceea04-f234-446f-9ed4-ce0815e436c8 alt="Keg on the docsk" width=400>
 
-Kegs may be mined to transport the fluid inside for the sake of moving fluids between workstations. Kegs may only hold 1000mB of fluids at a time. (approximately 4 bottles)
+Kegs may be mined to transport the fluid inside for the sake of moving fluids between workstations. Kegs may only hold 1000 millibuckets of fluids at a time. (approximately 4 bottles, or 1 bucket)
 
 <img src=https://github.com/user-attachments/assets/364fdfe1-5889-458a-9527-67549db08865 alt="A Keg loaded with Rice Wine" width=300>
 
