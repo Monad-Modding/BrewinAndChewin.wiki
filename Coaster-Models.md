@@ -1,6 +1,6 @@
 Models for Brewin' and Chewin's coaster are entirely resource pack driven. This means you'll only need to supply a block model, and then that will be loaded in-game when the associated item is placed on the coaster.
 
-Coaster Model definitions are located in the `assets/<namespace>/brewinandchewin/coaster` directory, and are JSON files, you are free to look at any existing defintions within the mod [here](https://github.com/MerchantPug/BrewinAndChewin/tree/1.20.1/src/main/resources/assets/brewinandchewin/brewinandchewin/coaster).
+Coaster Model definitions are located in the `assets/<namespace>/brewinandchewin/coaster` directory of your resource pack, and are JSON files. You are free to look at any existing defintions within the mod [here](https://github.com/MerchantPug/BrewinAndChewin/tree/1.20.1/src/main/resources/assets/brewinandchewin/brewinandchewin/coaster).
 
 > [!WARNING]
 > JSON does not support comments, make sure to remove any comments that are found here from your resource pack's JSON if you want a working example.
