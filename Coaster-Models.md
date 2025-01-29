@@ -37,5 +37,7 @@ The main two fields within coaster model files are `item` and `models`. You will
 
 ### Built-in Texture Modifiers
 `brewinandchewin:grass_tint` - Tints the texture based on the placement position's grass color.
+
 `brewinandchewin:glint` - Causes the layer to be rendered as an enchantment glint. (Please note that you'll need to render something below the glint)
+
 `brewinandchewin:potion_tint` - Tints the texture based on the item's potion color in NBT.
