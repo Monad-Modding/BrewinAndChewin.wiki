@@ -1,5 +1,9 @@
 # Welcome to the Brewin' and Chewin' wiki!
 
+> [!WARNING]  
+> The Brewin' and Chewin' wiki is a work in progress. 
+> Some links may not work as a result of the page not existing.
+
 This wiki explains general information about the mod, such as how its basic mechanics work, how to customise it, and how to contribute to the project. This wiki will be updated as things are added or changed in the mod.
 
 ### Disclaimer
